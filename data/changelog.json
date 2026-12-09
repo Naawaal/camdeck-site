@@ -1,6 +1,15 @@
 {
   "releases": [
     {
+      "version": "1.0.1",
+      "versionCode": 15,
+      "date": "2026-12-09",
+      "notes": [
+        "Firebase Crashlytics + Analytics on release builds (`Telemetry`, `LogIssueReporter`); debug keeps SDKs local-only.",
+        "In-app update check wired in Settings and on app start (`AppUpdateHost`), installing from the public `camdeck.pages.dev` manifest."
+      ]
+    },
+    {
       "version": "1.0.0",
       "versionCode": 14,
       "date": "2026-12-05",
