@@ -1,3 +1,22 @@
 {
-  "releases": []
+  "releases": [
+    {
+      "version": "1.0.0",
+      "versionCode": 16,
+      "date": "2026-12-09",
+      "notes": [
+        "Add V380, O-KAM Pro / VStarcam, ONVIF and RTSP cameras by device ID, IP address, RTSP link or the sticker QR code. CamDeck detects the brand for you.",
+        "Cameras already on your Wi-Fi show up ready to add: tap Add and enter the camera's password. CamDeck tells you if a camera is already in your list.",
+        "Import every camera from your V380 Pro or O-KAM Pro account at once.",
+        "24/7 recording on the camera's own microSD card, with recordings shown by day on a 24-hour timeline and a motion filter.",
+        "Back up a clip or a whole day to your own Google Drive, with Wi-Fi-only uploads and automatic background sync.",
+        "Payment soundbox: hear money received in 18 Nepali wallets and digital banks on the camera speaker or your phone, in Nepali or English.",
+        "Only money received is announced. OTPs, promotions and payments you send are never spoken.",
+        "Manage your cameras away from home without port forwarding.",
+        "Works without an account. Sign in only to sync your camera list to another phone.",
+        "CamDeck checks for new versions and offers updates right in the app.",
+        "No ads. Crash reports help us fix bugs and never include passwords, footage or payment details."
+      ]
+    }
+  ]
 }
