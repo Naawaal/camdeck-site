@@ -83,6 +83,11 @@
       if (!res.ok) throw new Error(String(res.status));
       const data = await res.json();
       const releases = Array.isArray(data.releases) ? data.releases : [];
+      if (!releases.length) {
+        root.innerHTML =
+          '<p class="lede">The first release notes will appear here soon. Meanwhile, grab the latest build from <a class="accent" href="https://github.com/Naawaal/camdeck-site/releases">GitHub Releases</a>.</p>';
+        return;
+      }
       root.innerHTML = releases
         .map((r, i) => {
           const notes = (r.notes || []).map((n) => `<li>${inline(n)}</li>`).join("");

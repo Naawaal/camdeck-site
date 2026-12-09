@@ -87,8 +87,10 @@ the site reads it to point every download button at the newest APK.
 }
 ```
 
-Release notes in `data/changelog.json` are shown on the site and in the app, so write them for users.
-See [RELEASE_FROM_PRIVATE.md](RELEASE_FROM_PRIVATE.md) for how the private workflow publishes here.
+Releases are cut in the private repo with `./tools/release.ps1 X.Y.Z`, which tags `vX.Y.Z`; the tag's
+workflow builds the APK, creates the GitHub Release here and updates these files. Release notes are shown
+on the site and in the app, so write them for users.
+See [RELEASE_FROM_PRIVATE.md](RELEASE_FROM_PRIVATE.md) for the full flow.
 
 ### Local preview
 
