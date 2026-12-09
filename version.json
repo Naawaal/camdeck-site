@@ -5,8 +5,8 @@
   "apkUrl": "https://github.com/Naawaal/camdeck-site/releases/download/v1.0.1/camdeck-1.0.1.apk",
   "pageUrl": "https://camdeck.pages.dev/",
   "changelog": [
-    "Firebase Crashlytics + Analytics on release builds (`Telemetry`, `LogIssueReporter`); debug keeps SDKs local-only.",
-    "In-app update check wired in Settings and on app start (`AppUpdateHost`), installing from the public `camdeck.pages.dev` manifest."
+    "Crash reports help us find and fix bugs faster. They never include passwords, footage or payment details.",
+    "CamDeck now checks for new versions and offers updates right in the app."
   ],
   "forceUpdate": false,
   "publishedAt": "2026-12-09T04:43:42.201Z"

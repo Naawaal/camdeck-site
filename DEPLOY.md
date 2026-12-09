@@ -1,8 +1,6 @@
 # Deploy CamDeck public site (Cloudflare Pages)
 
-GitHub username collision: private `Naawaal/CamDeck` already owns the
-case-insensitive name `camdeck`, so the public marketing repo is
-**[Naawaal/camdeck-site](https://github.com/Naawaal/camdeck-site)**.
+The public site lives in **[Naawaal/camdeck-site](https://github.com/Naawaal/camdeck-site)**.
 
 ## Connect Cloudflare Pages (one-time)
 

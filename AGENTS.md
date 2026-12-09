@@ -1,7 +1,7 @@
 # camdeck-site — guide for AI agents
 
-Public website, APK releases and update metadata for CamDeck (`https://camdeck.pages.dev`). The app source is in the
-private `Naawaal/CamDeck` repo; never copy private source, keystores, `google-services.json` or secrets here.
+Public website, APK releases and update metadata for CamDeck (`https://camdeck.pages.dev`). The app source is in a
+separate private repository; never copy private source, signing keys, app config files or credentials here.
 
 ## What this repo is
 
@@ -17,7 +17,7 @@ private `Naawaal/CamDeck` repo; never copy private source, keystores, `google-se
 ## Release data — owned by the release bot
 
 `version.json`, `data/latest.json` and `data/changelog.json` are written by `scripts/apply-release.mjs`, run by the
-private repo's Release workflow when a `vX.Y.Z` tag is pushed (`./tools/release.ps1` there). Don't hand-edit them
+app repository's release workflow when a `vX.Y.Z` tag is pushed. Don't hand-edit them
 or GitHub Releases unless the user asks. `version.json` is read by installed apps: its `apkUrl` must always point at
 an APK that exists, so delete an old release only after a newer one is live. See `RELEASE_FROM_PRIVATE.md`.
 

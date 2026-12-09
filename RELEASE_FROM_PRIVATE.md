@@ -1,9 +1,9 @@
 # How private CamDeck publishes here
 
-Releases are cut in the private `Naawaal/CamDeck` repo. Nothing in this repo needs
+Releases are cut in the private app repository. Nothing in this repo needs
 editing by hand for a normal release.
 
-## Cutting a release (private repo)
+## Cutting a release (app repository)
 
 1. Add a `## X.Y.Z` section to `CHANGELOG.md` with `- ` bullets written for users.
    They appear on the website changelog, in the GitHub Release and in the in-app
@@ -15,7 +15,7 @@ editing by hand for a normal release.
 ./tools/release.ps1 1.0.2           # bump, commit, tag v1.0.2, push
 ```
 
-Pushing the `vX.Y.Z` tag starts `.github/workflows/release.yml`.
+Pushing the `vX.Y.Z` tag starts the app repository's release workflow.
 
 ## What the workflow does here
 
@@ -27,8 +27,8 @@ Pushing the `vX.Y.Z` tag starts `.github/workflows/release.yml`.
 4. Commits `release: CamDeck X.Y.Z+N` as `camdeck-release-bot` and pushes `main`.
 5. Cloudflare Pages redeploys; download buttons and installed apps pick up the new build.
 
-Requires private-repo secret `PUBLIC_REPO_TOKEN` with Contents read/write on
-`Naawaal/camdeck-site`.
+The workflow uses a fine-grained token, stored as a secret in the app repository, with
+Contents read/write on this repository only.
 
 ## Removing a release
 

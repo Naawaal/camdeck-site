@@ -66,7 +66,7 @@ assets/fonts                    self-hosted Geist + Space Grotesk (OFL)
 assets/img/screens              app screens from the Flutter golden tests (.png + .webp)
 assets/img/icons                favicons and PWA icons
 version.json, data/*.json       release contract read by the app and the site
-scripts/apply-release.mjs       updates release metadata (run by the private release workflow)
+scripts/apply-release.mjs       updates release metadata (run by the release workflow)
 ```
 
 ### Release contract
@@ -87,7 +87,7 @@ the site reads it to point every download button at the newest APK.
 }
 ```
 
-Releases are cut in the private repo with `./tools/release.ps1 X.Y.Z`, which tags `vX.Y.Z`; the tag's
+Releases are cut in the private app repository by tagging `vX.Y.Z`; that tag's
 workflow builds the APK, creates the GitHub Release here and updates these files. Release notes are shown
 on the site and in the app, so write them for users.
 See [RELEASE_FROM_PRIVATE.md](RELEASE_FROM_PRIVATE.md) for the full flow.
@@ -105,4 +105,4 @@ python -m http.server 8000
 Cloudflare Pages, production branch `main`, no build command, output directory `/`.
 Details in [DEPLOY.md](DEPLOY.md). `_headers` sets CORS for the release JSON and cache rules for assets.
 
-> Never commit keystores, `google-services.json`, Supabase secrets or private app source here.
+> Never commit signing keys, app config files, credentials or private app source here.

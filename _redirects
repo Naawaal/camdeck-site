@@ -1,2 +1,13 @@
 # Cloudflare Pages — keep SPA-less static routing explicit
 / /index.html 200
+
+# Repo-only files: don't serve them on the website.
+/README.md / 301
+/DEPLOY.md / 301
+/RELEASE_FROM_PRIVATE.md / 301
+/AGENTS.md / 301
+/CLAUDE.md / 301
+/downloads/README.md / 301
+/scripts/* / 301
+/.github/* / 301
+/.gitignore / 301
