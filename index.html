@@ -8,17 +8,11 @@
       name="description"
       content="CamDeck manages V380, O-KAM, ONVIF and RTSP cameras with 24/7 SD recording, Google Drive backup, and payment announcements — no ads."
     />
-    <meta property="og:title" content="CamDeck" />
-    <meta
-      property="og:description"
-      content="Ad-free, local-first IP camera manager for Android."
-    />
-    <meta property="og:type" content="website" />
     <link rel="icon" href="/assets/img/mark.svg" type="image/svg+xml" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@500&family=Geist:wght@400;500;600&family=Space+Grotesk:wght@600&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="/assets/css/site.css" />
@@ -32,41 +26,88 @@
         </a>
         <ul class="nav-links">
           <li><a href="/features.html">Features</a></li>
-          <li><a href="/changelog.html" data-hide-sm>Changelog</a></li>
-          <li><a href="/privacy.html" data-hide-sm>Privacy</a></li>
+          <li><a href="/changelog.html">Changelog</a></li>
+          <li><a href="/privacy.html">Privacy</a></li>
         </ul>
+        <a class="btn btn-primary nav-cta" data-download href="https://github.com/Naawaal/camdeck-site/releases/latest">
+          Download
+        </a>
       </div>
     </header>
 
     <main>
       <section class="hero">
-        <div class="wrap hero-copy">
-          <div class="eyebrow">CamDeck for Android</div>
-          <h1>CamDeck</h1>
+        <div class="wrap">
+          <p class="overline">Android · com.nawaal.camdeck</p>
+          <h1>Your cameras. Your phone. No ads.</h1>
           <p class="lede">
-            Ad-free camera control for your shop and home — SD timelines, Drive
-            backup, and payment alerts spoken on the camera.
+            Manage V380, O-KAM, ONVIF, and RTSP cameras. Browse SD recordings,
+            back up clips to Google Drive, and hear payments on the camera speaker.
           </p>
           <div class="cta-row">
-            <a
-              class="btn btn-primary"
-              data-download
-              href="https://github.com/Naawaal/camdeck-site/releases/latest"
-            >
+            <a class="btn btn-primary" data-download href="https://github.com/Naawaal/camdeck-site/releases/latest">
               Download for Android
             </a>
-            <a class="btn btn-ghost" href="/features.html">See features</a>
+            <a class="btn btn-secondary" href="/features.html">See features</a>
           </div>
-          <p class="meta-line" data-version-meta>Latest Android build · loading…</p>
+          <p class="meta">Latest build <span data-version-meta>…</span></p>
+        </div>
+      </section>
+
+      <div class="wrap">
+        <div class="facts">
+          <div class="fact">
+            <strong>Ad-free</strong>
+            <span>No advertising SDKs. Camera passwords stay in Android Keystore.</span>
+          </div>
+          <div class="fact">
+            <strong>Local-first</strong>
+            <span>Cameras talk to your phone. Drive backup is optional and off by default.</span>
+          </div>
+          <div class="fact">
+            <strong>Shop ready</strong>
+            <span>Payment alerts speak only money received — not OTPs or promotions.</span>
+          </div>
+        </div>
+      </div>
+
+      <section class="section">
+        <div class="wrap">
+          <div class="section-head">
+            <div>
+              <h2>What it does</h2>
+              <p>The same jobs the app is built for.</p>
+            </div>
+            <a class="btn btn-secondary" href="/features.html">All features</a>
+          </div>
+          <div class="grid">
+            <article class="card">
+              <p class="overline">Cameras</p>
+              <h3>Multi-brand</h3>
+              <p>Add V380, O-KAM / VStarcam, ONVIF, and RTSP. Quick Add, QR, or LAN scan.</p>
+            </article>
+            <article class="card">
+              <p class="overline">Storage</p>
+              <h3>SD timelines</h3>
+              <p>Browse 24/7 microSD recordings, pull clips, and play them without a vendor cloud.</p>
+            </article>
+            <article class="card">
+              <p class="overline">Payments</p>
+              <h3>Soundbox</h3>
+              <p>Nepal wallets and banks announced on the camera speaker when money is received.</p>
+            </article>
+          </div>
         </div>
       </section>
     </main>
 
     <footer class="site-footer">
       <div class="wrap">
-        <span>© <span id="y"></span> CamDeck · com.nawaal.camdeck</span>
+        <span>© <span id="y"></span> CamDeck</span>
         <span>
           <a href="/privacy.html">Privacy</a>
+          ·
+          <a href="/changelog.html">Changelog</a>
           ·
           <a href="https://github.com/Naawaal/camdeck-site/releases">Releases</a>
         </span>

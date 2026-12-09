@@ -1,19 +1,18 @@
 (function () {
-  const downloadBtn = document.querySelector("[data-download]");
-  const versionMeta = document.querySelector("[data-version-meta]");
-
   async function loadLatest() {
     try {
       const res = await fetch("/version.json", { cache: "no-store" });
       if (!res.ok) return;
       const data = await res.json();
-      if (downloadBtn && data.apkUrl) {
-        downloadBtn.setAttribute("href", data.apkUrl);
-        downloadBtn.removeAttribute("aria-disabled");
+      if (data.apkUrl) {
+        document.querySelectorAll("[data-download]").forEach((el) => {
+          el.setAttribute("href", data.apkUrl);
+        });
       }
+      const versionMeta = document.querySelector("[data-version-meta]");
       if (versionMeta && data.version) {
         const code = data.versionCode != null ? ` (${data.versionCode})` : "";
-        versionMeta.textContent = `Latest Android build · v${data.version}${code}`;
+        versionMeta.textContent = `v${data.version}${code}`;
       }
       document.querySelectorAll("[data-latest-version]").forEach((el) => {
         el.textContent = data.version ? `v${data.version}` : el.textContent;
@@ -35,7 +34,7 @@
         .map((r) => {
           const notes = (r.notes || []).map((n) => `<li>${escapeHtml(n)}</li>`).join("");
           return `<article class="release">
-            <h2>v${escapeHtml(String(r.version || ""))}</h2>
+            <h2>CamDeck ${escapeHtml(String(r.version || ""))}</h2>
             <div class="when">${escapeHtml(String(r.date || ""))}${
               r.versionCode != null ? ` · build ${escapeHtml(String(r.versionCode))}` : ""
             }</div>

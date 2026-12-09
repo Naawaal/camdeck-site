@@ -12,7 +12,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@500&family=Geist:wght@400;500;600&family=Space+Grotesk:wght@600&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="/assets/css/site.css" />
@@ -26,73 +26,73 @@
         </a>
         <ul class="nav-links">
           <li><a href="/features.html">Features</a></li>
-          <li><a href="/changelog.html" data-hide-sm>Changelog</a></li>
+          <li><a href="/changelog.html">Changelog</a></li>
           <li><a href="/privacy.html" aria-current="page">Privacy</a></li>
         </ul>
+        <a class="btn btn-primary nav-cta" data-download href="https://github.com/Naawaal/camdeck-site/releases/latest">
+          Download
+        </a>
       </div>
     </header>
 
-    <main class="wrap prose">
-      <div class="page-hero">
-        <h1>Privacy Policy</h1>
-        <p>
-          Effective December 8, 2026 · Developer: Nawal
+    <main class="wrap">
+      <div class="page-head">
+        <p class="overline">Privacy</p>
+        <h1>Privacy policy</h1>
+        <p class="lede">
+          Effective December 8, 2026 · Nawal
           (<a href="mailto:nawalx197@gmail.com">nawalx197@gmail.com</a>) ·
-          Package <code>com.nawaal.camdeck</code>
+          <code>com.nawaal.camdeck</code>
         </p>
       </div>
 
-      <h2>Summary</h2>
-      <ul>
-        <li>No advertisements and no advertising SDKs.</li>
-        <li>CamDeck does not sell or broker your data, camera feeds, or payment alerts.</li>
-        <li>
-          Firebase Crashlytics / Analytics (release builds) never receive camera
-          passwords, Drive contents, notification bodies, or payment sender details.
-        </li>
-      </ul>
+      <article class="prose">
+        <h2>Summary</h2>
+        <ul>
+          <li>No advertisements and no advertising SDKs.</li>
+          <li>CamDeck does not sell your data, camera feeds, or payment alerts.</li>
+          <li>
+            Firebase Crashlytics and Analytics, in release builds, never receive camera passwords, Drive contents,
+            notification bodies, or payment sender details.
+          </li>
+        </ul>
 
-      <h2>Local storage</h2>
-      <p>
-        Camera profiles, preferences, encrypted credentials (Android Keystore),
-        recordings staged on-device, and diagnostic logs stay on your phone unless
-        you explicitly share them.
-      </p>
+        <h2>Local storage</h2>
+        <p>
+          Camera profiles, preferences, encrypted credentials in Android Keystore, recordings staged on the phone,
+          and diagnostic logs stay on the device unless you share them.
+        </p>
 
-      <h2>Optional account</h2>
-      <p>
-        Guest mode works without an account. Email or Google sign-in (via Supabase)
-        is only for authenticating your CamDeck session — Google Sign-In for login
-        does not request Drive permissions.
-      </p>
+        <h2>Optional account</h2>
+        <p>
+          Guest mode works without an account. Email or Google sign-in is only for your CamDeck session. Google
+          Sign-In for login does not request Drive permissions.
+        </p>
 
-      <h2>Google Drive backup</h2>
-      <p>
-        Backup is optional and off by default. CamDeck requests
-        <code>drive.file</code> scope only when you enable backup, and can access
-        only files/folders it creates under <code>CamDeck/</code>. Disable anytime
-        in Settings or revoke access at
-        <a href="https://myaccount.google.com/permissions">Google Account permissions</a>.
-      </p>
-      <p>
-        Use of Google APIs complies with the
-        <a href="https://developers.google.com/terms/api-services-user-data-policy"
-          >Google API Services User Data Policy</a
-        >, including Limited Use.
-      </p>
+        <h2>Google Drive backup</h2>
+        <p>
+          Backup is optional and off by default. CamDeck requests <code>drive.file</code> only when you turn backup
+          on, and can access only files it creates under <code>CamDeck/</code>. Turn it off in Settings, or revoke
+          access in
+          <a href="https://myaccount.google.com/permissions">Google Account permissions</a>.
+        </p>
+        <p>
+          Use of Google APIs follows the
+          <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>,
+          including Limited Use.
+        </p>
 
-      <h2>Payment announcements</h2>
-      <p>
-        Notification / SMS parsing for payment alerts runs on-device. Message bodies
-        are not uploaded to CamDeck servers. Only credit (money received) events are
-        announced when you enable the feature for a camera.
-      </p>
+        <h2>Payment announcements</h2>
+        <p>
+          Notification and SMS parsing runs on the phone. Message bodies are not uploaded. Only money received is
+          announced, and only when you enable it for a camera.
+        </p>
 
-      <h2>Contact</h2>
-      <p>
-        Questions about privacy:
-        <a href="mailto:nawalx197@gmail.com">nawalx197@gmail.com</a>
-      </p>
+        <h2>Contact</h2>
+        <p>
+          <a href="mailto:nawalx197@gmail.com">nawalx197@gmail.com</a>
+        </p>
+      </article>
     </main>
 
     <footer class="site-footer">

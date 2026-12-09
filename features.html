@@ -12,7 +12,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@500&family=Geist:wght@400;500;600&family=Space+Grotesk:wght@600&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="/assets/css/site.css" />
@@ -26,82 +26,64 @@
         </a>
         <ul class="nav-links">
           <li><a href="/features.html" aria-current="page">Features</a></li>
-          <li><a href="/changelog.html" data-hide-sm>Changelog</a></li>
-          <li><a href="/privacy.html" data-hide-sm>Privacy</a></li>
+          <li><a href="/changelog.html">Changelog</a></li>
+          <li><a href="/privacy.html">Privacy</a></li>
         </ul>
+        <a class="btn btn-primary nav-cta" data-download href="https://github.com/Naawaal/camdeck-site/releases/latest">
+          Download
+        </a>
       </div>
     </header>
 
-    <main class="wrap">
-      <div class="page-hero">
+    <main>
+      <div class="wrap page-head">
+        <p class="overline">Features</p>
         <h1>Built for real shops</h1>
-        <p>
-          One Android app for the cameras you already own — without ads, cloud
-          lock-in, or mystery subscriptions.
+        <p class="lede">
+          One Android app for the cameras you already own — without ads, cloud lock-in, or a subscription.
         </p>
       </div>
 
-      <div class="feature-grid">
-        <article class="feature">
-          <span class="tag">Cameras</span>
-          <h2>Multi-brand ready</h2>
-          <p>
-            Add V380, O-KAM / VStarcam, ONVIF, and RTSP cameras. Quick Add,
-            QR import, and LAN scan get devices online fast.
-          </p>
-        </article>
-        <article class="feature">
-          <span class="tag">Storage</span>
-          <h2>24/7 SD timelines</h2>
-          <p>
-            Browse continuous microSD recordings on a day timeline, pull clips
-            to the phone, and play them back without a vendor cloud.
-          </p>
-        </article>
-        <article class="feature">
-          <span class="tag">Backup</span>
-          <h2>Google Drive sync</h2>
-          <p>
-            Optional Drive backup with Wi-Fi-only mode and background sync.
-            CamDeck only sees folders it creates — nothing else in your Drive.
-          </p>
-        </article>
-        <article class="feature">
-          <span class="tag">Payments</span>
-          <h2>Payment soundbox</h2>
-          <p>
-            Announce money received on the camera speaker for Nepal wallets and
-            banks. Credits only — no OTPs, debit noise, or promo spam.
-          </p>
-        </article>
-        <article class="feature">
-          <span class="tag">Privacy</span>
-          <h2>Ad-free by design</h2>
-          <p>
-            No advertising SDKs. Camera passwords stay in Android Keystore.
-            Crashlytics is optional product telemetry — never payment text.
-          </p>
-        </article>
-        <article class="feature">
-          <span class="tag">Updates</span>
-          <h2>In-app upgrades</h2>
-          <p>
-            CamDeck checks the public release channel and offers updates with
-            changelog notes when a newer Android build is available.
-          </p>
-        </article>
-      </div>
-
-      <div class="cta-row" style="padding-bottom: 4rem">
-        <a
-          class="btn btn-primary"
-          data-download
-          href="https://github.com/Naawaal/camdeck-site/releases/latest"
-        >
-          Download for Android
-        </a>
-        <a class="btn btn-ghost" href="/changelog.html">Read changelog</a>
-      </div>
+      <section class="section">
+        <div class="wrap grid">
+          <article class="card">
+            <p class="overline">Cameras</p>
+            <h2>Multi-brand ready</h2>
+            <p>Add V380, O-KAM / VStarcam, ONVIF, and RTSP cameras. Quick Add, QR import, and LAN scan get devices online fast.</p>
+          </article>
+          <article class="card">
+            <p class="overline">Storage</p>
+            <h2>24/7 SD timelines</h2>
+            <p>Browse continuous microSD recordings on a day timeline, pull clips to the phone, and play them back without a vendor cloud.</p>
+          </article>
+          <article class="card">
+            <p class="overline">Backup</p>
+            <h2>Google Drive sync</h2>
+            <p>Optional Drive backup with Wi-Fi-only mode and background sync. CamDeck only sees folders it creates.</p>
+          </article>
+          <article class="card">
+            <p class="overline">Payments</p>
+            <h2>Payment soundbox</h2>
+            <p>Announce money received on the camera speaker for Nepal wallets and banks. Credits only — no OTPs or promo spam.</p>
+          </article>
+          <article class="card">
+            <p class="overline">Privacy</p>
+            <h2>Ad-free by design</h2>
+            <p>No advertising SDKs. Camera passwords stay in Android Keystore. Crashlytics never receives payment text.</p>
+          </article>
+          <article class="card">
+            <p class="overline">Updates</p>
+            <h2>In-app upgrades</h2>
+            <p>CamDeck checks the public release channel and offers an update with notes when a newer build is available.</p>
+          </article>
+        </div>
+        <div class="wrap cta-row" style="margin-top: 32px">
+          <a class="btn btn-primary" data-download href="https://github.com/Naawaal/camdeck-site/releases/latest">
+            Download for Android
+          </a>
+          <a class="btn btn-secondary" href="/changelog.html">Read changelog</a>
+        </div>
+      </section>
     </main>
 
     <footer class="site-footer">
