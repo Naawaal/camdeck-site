@@ -25,7 +25,7 @@ body:
     id: version
     attributes:
       label: CamDeck version
-      description: Settings → Support → Check for updates shows it (e.g. 1.0.1)
+      description: Settings → Support → Check for updates shows it (e.g. 1.0.0)
     validations:
       required: true
   - type: dropdown

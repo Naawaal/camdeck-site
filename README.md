@@ -76,10 +76,10 @@ the site reads it to point every download button at the newest APK.
 
 ```json
 {
-  "version": "1.0.1",
+  "version": "1.0.0",
   "versionCode": 15,
   "minSupportedVersionCode": 1,
-  "apkUrl": "https://github.com/Naawaal/camdeck-site/releases/download/v1.0.1/camdeck-1.0.1.apk",
+  "apkUrl": "https://github.com/Naawaal/camdeck-site/releases/download/v1.0.0/camdeck-1.0.0.apk",
   "pageUrl": "https://camdeck.pages.dev/",
   "changelog": ["…"],
   "forceUpdate": false,

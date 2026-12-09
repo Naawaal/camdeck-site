@@ -4,9 +4,9 @@
  *
  * Usage:
  *   node scripts/apply-release.mjs \
- *     --version 1.0.1 \
+ *     --version 1.0.0 \
  *     --version-code 15 \
- *     --apk-url https://github.com/Naawaal/camdeck-site/releases/download/v1.0.1/camdeck-1.0.1.apk \
+ *     --apk-url https://github.com/Naawaal/camdeck-site/releases/download/v1.0.0/camdeck-1.0.0.apk \
  *     --notes-file /tmp/notes.txt \
  *     [--force] \
  *     [--min-supported 1] \
