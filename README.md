@@ -2,6 +2,9 @@
 
 Public marketing and download site for **CamDeck** (`com.nawaal.camdeck`).
 
+> **Repo name:** GitHub already has private `Naawaal/CamDeck`, so this public
+> site lives at **`Naawaal/camdeck-site`** (GitHub names are case-insensitive).
+
 This repository is intentionally separate from the private app source. It hosts:
 
 - Landing / features / privacy / changelog pages
