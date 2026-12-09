@@ -5,9 +5,20 @@ Public marketing and download site for **CamDeck** (`com.nawaal.camdeck`).
 > **Repo name:** GitHub already has private `Naawaal/CamDeck`, so this public
 > site lives at **`Naawaal/camdeck-site`** (GitHub names are case-insensitive).
 
+<p align="center">
+  <img src="assets/img/screens/cameras.png" alt="CamDeck cameras" width="180" />
+  &nbsp;
+  <img src="assets/img/screens/camera-settings.png" alt="Camera settings" width="180" />
+  &nbsp;
+  <img src="assets/img/screens/recordings.png" alt="Recordings" width="180" />
+  &nbsp;
+  <img src="assets/img/screens/settings.png" alt="Settings" width="180" />
+</p>
+
 This repository is intentionally separate from the private app source. It hosts:
 
 - Landing / features / privacy / changelog pages
+- UI screenshots (copied from the app’s golden tests)
 - `version.json` — machine-readable release contract for in-app updates
 - GitHub Release APK assets (published by the private app’s release workflow)
 
