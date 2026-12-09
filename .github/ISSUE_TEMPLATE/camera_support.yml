@@ -1,0 +1,33 @@
+name: Camera support request
+description: My camera doesn't connect or isn't detected
+labels: [camera-support]
+body:
+  - type: input
+    id: model
+    attributes:
+      label: Camera model and brand
+      description: As printed on the box or sticker
+    validations:
+      required: true
+  - type: input
+    id: vendor_app
+    attributes:
+      label: Which app does it normally use?
+      placeholder: e.g. V380 Pro, O-KAM Pro, iCSee, …
+    validations:
+      required: true
+  - type: input
+    id: id_prefix
+    attributes:
+      label: Device ID prefix
+      description: Only the letters at the start (e.g. VSTB) — not the full ID.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happens when you add it?
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: CamDeck version

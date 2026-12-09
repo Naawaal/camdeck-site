@@ -1,108 +1,134 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" class="no-js">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Privacy Policy — CamDeck</title>
-    <meta
-      name="description"
-      content="Privacy Policy for CamDeck (com.nawaal.camdeck) — ad-free, local-first IP camera manager."
-    />
-    <link rel="icon" href="/assets/img/mark.svg" type="image/svg+xml" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@500&family=Geist:wght@400;500;600&family=Space+Grotesk:wght@600&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="/assets/css/site.css" />
+    <title>Privacy policy — CamDeck</title>
+    <meta name="description" content="How CamDeck handles camera credentials, recordings, Google Drive backup, payment notifications and crash reports." />
+    <link rel="canonical" href="https://camdeck.pages.dev/privacy.html" />
+    <meta name="theme-color" content="#0b0c0e" />
+    <link rel="icon" href="/favicon.ico" sizes="48x48" />
+    <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/assets/img/icons/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="CamDeck" />
+    <meta property="og:title" content="Privacy policy — CamDeck" />
+    <meta property="og:description" content="How CamDeck handles camera credentials, recordings, Google Drive backup, payment notifications and crash reports." />
+    <meta property="og:url" content="https://camdeck.pages.dev/privacy.html" />
+    <meta property="og:image" content="https://camdeck.pages.dev/assets/img/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="CamDeck — Your cameras. Your rules." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preload" href="/assets/fonts/SpaceGrotesk-SemiBold.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/assets/fonts/Geist-Regular.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="/assets/css/site.css?v=3" />
   </head>
   <body>
+    <a class="skip" href="#main">Skip to content</a>
     <header class="site-header">
-      <div class="wrap nav">
-        <a class="brand" href="/">
-          <img class="brand-mark" src="/assets/img/mark.svg" alt="" />
+      <nav class="wrap nav" aria-label="Main">
+        <a class="brand" href="/" aria-label="CamDeck home">
+          <img src="/assets/img/favicon.svg" alt="" width="30" height="30" />
           CamDeck
         </a>
-        <ul class="nav-links">
+        <ul class="nav-links" id="nav-links">
           <li><a href="/features.html">Features</a></li>
+          <li><a href="/#faq">FAQ</a></li>
           <li><a href="/changelog.html">Changelog</a></li>
           <li><a href="/privacy.html" aria-current="page">Privacy</a></li>
+          <li class="mobile-only"><a href="https://github.com/Naawaal/camdeck-site">GitHub</a></li>
+          <li class="mobile-only"><a data-download href="https://github.com/Naawaal/camdeck-site/releases/latest">Download for Android</a></li>
         </ul>
-        <a class="btn btn-primary nav-cta" data-download href="https://github.com/Naawaal/camdeck-site/releases/latest">
-          Download
-        </a>
-      </div>
+        <a class="nav-github" href="https://github.com/Naawaal/camdeck-site" aria-label="CamDeck on GitHub"><svg aria-hidden="true"><use href="/assets/img/icons.svg#github"/></svg></a>
+        <a class="btn btn-primary btn-sm nav-cta" data-download href="https://github.com/Naawaal/camdeck-site/releases/latest"><svg aria-hidden="true"><use href="/assets/img/icons.svg#download"/></svg>Download</a>
+        <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu"><svg aria-hidden="true"><use href="/assets/img/icons.svg#menu"/></svg></button>
+      </nav>
     </header>
 
-    <main class="wrap">
-      <div class="page-head">
-        <p class="overline">Privacy</p>
+    <main id="main">
+      <div class="wrap page-head">
+        <span class="eyebrow">Privacy</span>
         <h1>Privacy policy</h1>
-        <p class="lede">
-          Effective December 8, 2026 · Nawal
-          (<a href="mailto:nawalx197@gmail.com">nawalx197@gmail.com</a>) ·
-          <code>com.nawaal.camdeck</code>
-        </p>
+        <p class="lede">Effective December 8, 2026 · CamDeck for Android (<code>com.nawaal.camdeck</code>)</p>
       </div>
-
-      <article class="prose">
-        <h2>Summary</h2>
-        <ul>
-          <li>No advertisements and no advertising SDKs.</li>
-          <li>CamDeck does not sell your data, camera feeds, or payment alerts.</li>
-          <li>
-            Firebase Crashlytics and Analytics, in release builds, never receive camera passwords, Drive contents,
-            notification bodies, or payment sender details.
-          </li>
-        </ul>
-
-        <h2>Local storage</h2>
-        <p>
-          Camera profiles, preferences, encrypted credentials in Android Keystore, recordings staged on the phone,
-          and diagnostic logs stay on the device unless you share them.
-        </p>
-
-        <h2>Optional account</h2>
-        <p>
-          Guest mode works without an account. Email or Google sign-in is only for your CamDeck session. Google
-          Sign-In for login does not request Drive permissions.
-        </p>
-
-        <h2>Google Drive backup</h2>
-        <p>
-          Backup is optional and off by default. CamDeck requests <code>drive.file</code> only when you turn backup
-          on, and can access only files it creates under <code>CamDeck/</code>. Turn it off in Settings, or revoke
-          access in
-          <a href="https://myaccount.google.com/permissions">Google Account permissions</a>.
-        </p>
-        <p>
-          Use of Google APIs follows the
-          <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>,
-          including Limited Use.
-        </p>
-
-        <h2>Payment announcements</h2>
-        <p>
-          Notification and SMS parsing runs on the phone. Message bodies are not uploaded. Only money received is
-          announced, and only when you enable it for a camera.
-        </p>
-
-        <h2>Contact</h2>
-        <p>
-          <a href="mailto:nawalx197@gmail.com">nawalx197@gmail.com</a>
-        </p>
-      </article>
+      <div class="wrap doc">
+        <nav class="toc" aria-label="On this page">
+          <p>On this page</p>
+          <a href="#summary">Summary</a>
+          <a href="#local">Local storage</a>
+          <a href="#account">Optional account</a>
+          <a href="#import">Importing from vendor apps</a>
+          <a href="#drive">Google Drive backup</a>
+          <a href="#payments">Payment announcements</a>
+          <a href="#telemetry">Crash reports and analytics</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <article class="prose">
+          <div class="summary-box" id="summary">
+            <h2>Summary</h2>
+            <ul>
+              <li>No advertisements and no advertising SDKs.</li>
+              <li>CamDeck does not sell your data, camera footage or payment alerts.</li>
+              <li>Your cameras, recordings and passwords stay on your phone and camera unless you turn on a feature that says otherwise.</li>
+            </ul>
+          </div>
+          <h2 id="local">Local storage</h2>
+          <p>Camera profiles, preferences, encrypted credentials (Android Keystore), recordings staged on the phone and diagnostic logs stay on the device unless you share them.</p>
+          <h2 id="account">Optional account</h2>
+          <p>Guest mode works without an account. Email or Google sign-in is only for your CamDeck session and syncing your camera list. Google Sign-In for login does not request Drive permissions.</p>
+          <h2 id="import">Importing from vendor apps</h2>
+          <p>When you import cameras from V380 Pro or O-KAM Pro, your vendor password is sent only to that vendor’s own server. It is never uploaded to CamDeck. If you choose to stay connected for remote viewing, it is kept encrypted on this phone.</p>
+          <h2 id="drive">Google Drive backup</h2>
+          <p>Backup is optional and off by default. CamDeck requests <code>drive.file</code> only when you turn backup on, and can access only files it creates under <code>CamDeck/</code>. Turn it off in Settings, or revoke access in <a href="https://myaccount.google.com/permissions">Google Account permissions</a>.</p>
+          <p>Use of Google APIs follows the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+          <h2 id="payments">Payment announcements</h2>
+          <p>Notification and SMS parsing runs on the phone. Message bodies are not uploaded. Only money received is announced, and only when you enable it for a camera.</p>
+          <h2 id="telemetry">Crash reports and analytics</h2>
+          <p>Release builds use Firebase Crashlytics and Analytics to find crashes and understand which features are used. They never receive camera passwords, Drive contents, notification bodies or payment sender details.</p>
+          <h2 id="contact">Contact</h2>
+          <p>Questions or requests: <a href="mailto:nawalx197@gmail.com">nawalx197@gmail.com</a>.</p>
+        </article>
+      </div>
     </main>
-
     <footer class="site-footer">
       <div class="wrap">
-        <span>© <span id="y"></span> CamDeck</span>
-        <span><a href="/">Home</a></span>
+        <div class="foot-grid">
+          <div>
+            <a class="brand" href="/"><img src="/assets/img/favicon.svg" alt="" width="30" height="30" />CamDeck</a>
+            <p>The ad-free Android app for V380, O-KAM, ONVIF and RTSP cameras.</p>
+          </div>
+          <div>
+            <h4>Product</h4>
+            <ul>
+              <li><a href="/features.html">Features</a></li>
+              <li><a href="/changelog.html">Changelog</a></li>
+              <li><a data-download href="https://github.com/Naawaal/camdeck-site/releases/latest">Download APK</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4>Project</h4>
+            <ul>
+              <li><a href="https://github.com/Naawaal/camdeck-site">GitHub</a></li>
+              <li><a href="https://github.com/Naawaal/camdeck-site/releases">Releases</a></li>
+              <li><a href="https://github.com/Naawaal/camdeck-site/issues">Report an issue</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4>Legal</h4>
+            <ul>
+              <li><a href="/privacy.html">Privacy policy</a></li>
+              <li><a href="mailto:nawalx197@gmail.com">Contact</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="foot-base">
+          <span>© <span data-year>2026</span> CamDeck</span>
+          <span>Latest release <span data-version>v1.0.1</span></span>
+        </div>
       </div>
     </footer>
-    <script>
-      document.getElementById("y").textContent = new Date().getFullYear();
-    </script>
+    <script src="/assets/js/site.js?v=2" defer></script>
   </body>
 </html>

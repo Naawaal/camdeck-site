@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Download the latest CamDeck
+    url: https://github.com/Naawaal/camdeck-site/releases/latest
+    about: Make sure you're on the newest version before reporting.
+  - name: Privacy questions
+    url: https://camdeck.pages.dev/privacy.html
+    about: How CamDeck handles your data, and how to contact us.

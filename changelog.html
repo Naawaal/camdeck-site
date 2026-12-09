@@ -1,57 +1,101 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" class="no-js">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Changelog — CamDeck</title>
-    <meta name="description" content="CamDeck release notes and Android build history." />
-    <link rel="icon" href="/assets/img/mark.svg" type="image/svg+xml" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@500&family=Geist:wght@400;500;600&family=Space+Grotesk:wght@600&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="/assets/css/site.css" />
+    <meta name="description" content="Release notes for every CamDeck Android build." />
+    <link rel="canonical" href="https://camdeck.pages.dev/changelog.html" />
+    <meta name="theme-color" content="#0b0c0e" />
+    <link rel="icon" href="/favicon.ico" sizes="48x48" />
+    <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/assets/img/icons/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="CamDeck" />
+    <meta property="og:title" content="Changelog — CamDeck" />
+    <meta property="og:description" content="Release notes for every CamDeck Android build." />
+    <meta property="og:url" content="https://camdeck.pages.dev/changelog.html" />
+    <meta property="og:image" content="https://camdeck.pages.dev/assets/img/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="CamDeck — Your cameras. Your rules." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preload" href="/assets/fonts/SpaceGrotesk-SemiBold.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/assets/fonts/Geist-Regular.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="/assets/css/site.css?v=3" />
   </head>
   <body>
+    <a class="skip" href="#main">Skip to content</a>
     <header class="site-header">
-      <div class="wrap nav">
-        <a class="brand" href="/">
-          <img class="brand-mark" src="/assets/img/mark.svg" alt="" />
+      <nav class="wrap nav" aria-label="Main">
+        <a class="brand" href="/" aria-label="CamDeck home">
+          <img src="/assets/img/favicon.svg" alt="" width="30" height="30" />
           CamDeck
         </a>
-        <ul class="nav-links">
+        <ul class="nav-links" id="nav-links">
           <li><a href="/features.html">Features</a></li>
+          <li><a href="/#faq">FAQ</a></li>
           <li><a href="/changelog.html" aria-current="page">Changelog</a></li>
           <li><a href="/privacy.html">Privacy</a></li>
+          <li class="mobile-only"><a href="https://github.com/Naawaal/camdeck-site">GitHub</a></li>
+          <li class="mobile-only"><a data-download href="https://github.com/Naawaal/camdeck-site/releases/latest">Download for Android</a></li>
         </ul>
-        <a class="btn btn-primary nav-cta" data-download href="https://github.com/Naawaal/camdeck-site/releases/latest">
-          Download
-        </a>
-      </div>
+        <a class="nav-github" href="https://github.com/Naawaal/camdeck-site" aria-label="CamDeck on GitHub"><svg aria-hidden="true"><use href="/assets/img/icons.svg#github"/></svg></a>
+        <a class="btn btn-primary btn-sm nav-cta" data-download href="https://github.com/Naawaal/camdeck-site/releases/latest"><svg aria-hidden="true"><use href="/assets/img/icons.svg#download"/></svg>Download</a>
+        <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu"><svg aria-hidden="true"><use href="/assets/img/icons.svg#menu"/></svg></button>
+      </nav>
     </header>
 
-    <main class="wrap">
-      <div class="page-head">
-        <p class="overline">Releases</p>
+    <main id="main">
+      <div class="wrap page-head">
+        <span class="eyebrow">Releases</span>
         <h1>Changelog</h1>
-        <p class="lede">Public notes for CamDeck Android. Latest: <span data-latest-version>…</span></p>
+        <p class="lede">What’s new in each CamDeck build. Installed copies check for updates and show these notes in-app.</p>
       </div>
-      <div class="stack" data-changelog>
-        <p class="lede">Loading releases…</p>
+      <div class="wrap section" style="padding-top:0">
+        <div class="timeline" data-changelog aria-live="polite">
+          <div class="skeleton"></div>
+        </div>
       </div>
     </main>
-
     <footer class="site-footer">
       <div class="wrap">
-        <span>© <span id="y"></span> CamDeck</span>
-        <span><a href="https://github.com/Naawaal/camdeck-site/releases">GitHub Releases</a></span>
+        <div class="foot-grid">
+          <div>
+            <a class="brand" href="/"><img src="/assets/img/favicon.svg" alt="" width="30" height="30" />CamDeck</a>
+            <p>The ad-free Android app for V380, O-KAM, ONVIF and RTSP cameras.</p>
+          </div>
+          <div>
+            <h4>Product</h4>
+            <ul>
+              <li><a href="/features.html">Features</a></li>
+              <li><a href="/changelog.html">Changelog</a></li>
+              <li><a data-download href="https://github.com/Naawaal/camdeck-site/releases/latest">Download APK</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4>Project</h4>
+            <ul>
+              <li><a href="https://github.com/Naawaal/camdeck-site">GitHub</a></li>
+              <li><a href="https://github.com/Naawaal/camdeck-site/releases">Releases</a></li>
+              <li><a href="https://github.com/Naawaal/camdeck-site/issues">Report an issue</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4>Legal</h4>
+            <ul>
+              <li><a href="/privacy.html">Privacy policy</a></li>
+              <li><a href="mailto:nawalx197@gmail.com">Contact</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="foot-base">
+          <span>© <span data-year>2026</span> CamDeck</span>
+          <span>Latest release <span data-version>v1.0.1</span></span>
+        </div>
       </div>
     </footer>
-    <script>
-      document.getElementById("y").textContent = new Date().getFullYear();
-    </script>
-    <script src="/assets/js/site.js"></script>
+    <script src="/assets/js/site.js?v=2" defer></script>
   </body>
 </html>

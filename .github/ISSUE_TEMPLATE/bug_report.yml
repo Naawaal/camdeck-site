@@ -1,0 +1,47 @@
+name: Bug report
+description: Something in CamDeck isn't working
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting! Please **don't** paste camera passwords, account emails or payment details here.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open …
+        2. Tap …
+        3. See …
+  - type: input
+    id: version
+    attributes:
+      label: CamDeck version
+      description: Settings → Support → Check for updates shows it (e.g. 1.0.1)
+    validations:
+      required: true
+  - type: dropdown
+    id: brand
+    attributes:
+      label: Camera brand
+      options: [V380 / V380 Pro, O-KAM Pro / VStarcam, ONVIF, RTSP, Other / not camera related]
+    validations:
+      required: true
+  - type: input
+    id: phone
+    attributes:
+      label: Phone and Android version
+      placeholder: e.g. Samsung A15, Android 14
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs or screenshots
+      description: Settings → Support → App logs. Logs are redacted, but double-check before pasting.

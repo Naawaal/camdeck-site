@@ -1,131 +1,141 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" class="no-js">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Features — CamDeck</title>
-    <meta
-      name="description"
-      content="CamDeck features: multi-brand cameras, 24/7 SD recording, Google Drive backup, payment soundbox, and no ads."
-    />
-    <link rel="icon" href="/assets/img/mark.svg" type="image/svg+xml" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@500&family=Geist:wght@400;500;600&family=Space+Grotesk:wght@600&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="/assets/css/site.css" />
+    <meta name="description" content="Every CamDeck feature: multi-brand camera setup, import from V380 Pro and O-KAM Pro, 24/7 SD recording, Google Drive backup and a payment soundbox." />
+    <link rel="canonical" href="https://camdeck.pages.dev/features.html" />
+    <meta name="theme-color" content="#0b0c0e" />
+    <link rel="icon" href="/favicon.ico" sizes="48x48" />
+    <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/assets/img/icons/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="CamDeck" />
+    <meta property="og:title" content="Features — CamDeck" />
+    <meta property="og:description" content="Every CamDeck feature: multi-brand camera setup, import from V380 Pro and O-KAM Pro, 24/7 SD recording, Google Drive backup and a payment soundbox." />
+    <meta property="og:url" content="https://camdeck.pages.dev/features.html" />
+    <meta property="og:image" content="https://camdeck.pages.dev/assets/img/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="CamDeck — Your cameras. Your rules." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preload" href="/assets/fonts/SpaceGrotesk-SemiBold.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/assets/fonts/Geist-Regular.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="/assets/css/site.css?v=3" />
   </head>
   <body>
+    <a class="skip" href="#main">Skip to content</a>
     <header class="site-header">
-      <div class="wrap nav">
-        <a class="brand" href="/">
-          <img class="brand-mark" src="/assets/img/mark.svg" alt="" />
+      <nav class="wrap nav" aria-label="Main">
+        <a class="brand" href="/" aria-label="CamDeck home">
+          <img src="/assets/img/favicon.svg" alt="" width="30" height="30" />
           CamDeck
         </a>
-        <ul class="nav-links">
+        <ul class="nav-links" id="nav-links">
           <li><a href="/features.html" aria-current="page">Features</a></li>
+          <li><a href="/#faq">FAQ</a></li>
           <li><a href="/changelog.html">Changelog</a></li>
           <li><a href="/privacy.html">Privacy</a></li>
+          <li class="mobile-only"><a href="https://github.com/Naawaal/camdeck-site">GitHub</a></li>
+          <li class="mobile-only"><a data-download href="https://github.com/Naawaal/camdeck-site/releases/latest">Download for Android</a></li>
         </ul>
-        <a class="btn btn-primary nav-cta" data-download href="https://github.com/Naawaal/camdeck-site/releases/latest">
-          Download
-        </a>
-      </div>
+        <a class="nav-github" href="https://github.com/Naawaal/camdeck-site" aria-label="CamDeck on GitHub"><svg aria-hidden="true"><use href="/assets/img/icons.svg#github"/></svg></a>
+        <a class="btn btn-primary btn-sm nav-cta" data-download href="https://github.com/Naawaal/camdeck-site/releases/latest"><svg aria-hidden="true"><use href="/assets/img/icons.svg#download"/></svg>Download</a>
+        <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu"><svg aria-hidden="true"><use href="/assets/img/icons.svg#menu"/></svg></button>
+      </nav>
     </header>
 
-    <main>
+    <main id="main">
       <div class="wrap page-head">
-        <p class="overline">Features</p>
-        <h1>Built for real shops</h1>
-        <p class="lede">
-          One Android app for the cameras you already own — without ads, cloud lock-in, or a subscription.
-        </p>
+        <span class="eyebrow">Features</span>
+        <h1>Built for real shops.</h1>
+        <p class="lede">One Android app for the cameras you already own — without ads, cloud lock-in or a subscription.</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" data-download href="https://github.com/Naawaal/camdeck-site/releases/latest"><svg aria-hidden="true"><use href="/assets/img/icons.svg#android"/></svg>Download for Android</a>
+          <a class="btn btn-ghost" href="/changelog.html">What’s new</a>
+        </div>
       </div>
-
-      <section class="shots" aria-label="App screens">
+      <div class="wrap">
+        <div class="gallery" tabindex="0" aria-label="App screens">
+            <figure><div class="device"><div class="screen"><picture><source srcset="/assets/img/screens/cameras.webp" type="image/webp" /><img src="/assets/img/screens/cameras.png" width="400" height="860" alt="Cameras screen" loading="lazy" decoding="async" /></picture></div></div><figcaption>Cameras</figcaption></figure>
+            <figure><div class="device"><div class="screen"><picture><source srcset="/assets/img/screens/camera-settings.webp" type="image/webp" /><img src="/assets/img/screens/camera-settings.png" width="400" height="860" alt="Camera hub screen" loading="lazy" decoding="async" /></picture></div></div><figcaption>Camera hub</figcaption></figure>
+            <figure><div class="device"><div class="screen"><picture><source srcset="/assets/img/screens/recordings.webp" type="image/webp" /><img src="/assets/img/screens/recordings.png" width="400" height="860" alt="Recordings screen" loading="lazy" decoding="async" /></picture></div></div><figcaption>Recordings</figcaption></figure>
+            <figure><div class="device"><div class="screen"><picture><source srcset="/assets/img/screens/add.webp" type="image/webp" /><img src="/assets/img/screens/add.png" width="400" height="860" alt="Add camera screen" loading="lazy" decoding="async" /></picture></div></div><figcaption>Add camera</figcaption></figure>
+            <figure><div class="device"><div class="screen"><picture><source srcset="/assets/img/screens/import.webp" type="image/webp" /><img src="/assets/img/screens/import.png" width="400" height="860" alt="Import screen" loading="lazy" decoding="async" /></picture></div></div><figcaption>Import</figcaption></figure>
+            <figure><div class="device"><div class="screen"><picture><source srcset="/assets/img/screens/setup.webp" type="image/webp" /><img src="/assets/img/screens/setup.png" width="400" height="860" alt="Setup screen" loading="lazy" decoding="async" /></picture></div></div><figcaption>Setup</figcaption></figure>
+            <figure><div class="device"><div class="screen"><picture><source srcset="/assets/img/screens/settings.webp" type="image/webp" /><img src="/assets/img/screens/settings.png" width="400" height="860" alt="Settings screen" loading="lazy" decoding="async" /></picture></div></div><figcaption>Settings</figcaption></figure>
+            <figure><div class="device"><div class="screen"><picture><source srcset="/assets/img/screens/welcome.webp" type="image/webp" /><img src="/assets/img/screens/welcome.png" width="400" height="860" alt="Welcome screen" loading="lazy" decoding="async" /></picture></div></div><figcaption>Welcome</figcaption></figure>
+        </div>
+      </div>
+      <section class="section">
+        <div class="wrap feature-groups">
+          <section class="feature-group">
+            <header class="reveal"><span class="eyebrow">Cameras</span><h2>Cameras</h2><p>Add, import and set up the cameras you own.</p></header>
+            <div class="grid"><article class="card reveal"><span class="ic"><svg aria-hidden="true"><use href="/assets/img/icons.svg#scan"/></svg></span><h3>Add by ID, IP or RTSP</h3><p>Paste or scan anything — device ID, IP address or RTSP link. Brand detection runs as you type.</p></article><article class="card reveal"><span class="ic"><svg aria-hidden="true"><use href="/assets/img/icons.svg#wifi"/></svg></span><h3>One-tap LAN add</h3><p>Cameras already on your Wi-Fi appear with an Add button that tries factory passwords first.</p></article><article class="card reveal"><span class="ic"><svg aria-hidden="true"><use href="/assets/img/icons.svg#import"/></svg></span><h3>Import from your old app</h3><p>Sign in with V380 Pro or O-KAM Pro once and every camera on the account is added.</p></article><article class="card reveal"><span class="ic"><svg aria-hidden="true"><use href="/assets/img/icons.svg#zap"/></svg></span><h3>New-camera setup</h3><p>Joins the camera’s hotspot, sends your Wi-Fi details, and picks the 2.4 GHz band for you.</p></article></div>
+          </section>
+          <section class="feature-group">
+            <header class="reveal"><span class="eyebrow">Recording</span><h2>Recording</h2><p>Continuous footage without a DVR or cloud plan.</p></header>
+            <div class="grid"><article class="card reveal"><span class="ic"><svg aria-hidden="true"><use href="/assets/img/icons.svg#sd"/></svg></span><h3>24/7 on the SD card</h3><p>Loop recording on the camera’s own microSD. Oldest footage is overwritten automatically.</p></article><article class="card reveal"><span class="ic"><svg aria-hidden="true"><use href="/assets/img/icons.svg#film"/></svg></span><h3>Timeline playback</h3><p>Browse recordings by day, play them on demand, and see card usage at a glance.</p></article><article class="card reveal"><span class="ic"><svg aria-hidden="true"><use href="/assets/img/icons.svg#cloud-up"/></svg></span><h3>Google Drive backup</h3><p>Resumable uploads to CamDeck/&lt;camera&gt;/&lt;date&gt; with a retry queue and Wi-Fi-only background sync.</p></article><article class="card reveal"><span class="ic"><svg aria-hidden="true"><use href="/assets/img/icons.svg#globe"/></svg></span><h3>Away from home</h3><p>Reach O-KAM and V380 cameras over P2P to manage settings and the SD card — no port forwarding.</p></article></div>
+          </section>
+          <section class="feature-group">
+            <header class="reveal"><span class="eyebrow">Payments</span><h2>Payments</h2><p>A soundbox for your shop, built from the camera you already have.</p></header>
+            <div class="grid"><article class="card reveal"><span class="ic"><svg aria-hidden="true"><use href="/assets/img/icons.svg#banknote"/></svg></span><h3>18 wallets & banks</h3><p>Choose the Nepali wallets and digital banks to listen to, per camera.</p></article><article class="card reveal"><span class="ic"><svg aria-hidden="true"><use href="/assets/img/icons.svg#mic"/></svg></span><h3>Nepali or English voice</h3><p>Neural text-to-speech announces the credited amount with a soundbox chime.</p></article><article class="card reveal"><span class="ic"><svg aria-hidden="true"><use href="/assets/img/icons.svg#volume"/></svg></span><h3>Camera or phone speaker</h3><p>Plays through the camera’s talkback speaker, or the phone if you prefer.</p></article><article class="card reveal"><span class="ic"><svg aria-hidden="true"><use href="/assets/img/icons.svg#shield"/></svg></span><h3>Credits only</h3><p>OTPs, promotions and debits are ignored. Message text never leaves the phone.</p></article></div>
+          </section>
+          <section class="feature-group">
+            <header class="reveal"><span class="eyebrow">Trust</span><h2>Trust</h2><p>The parts you don’t see.</p></header>
+            <div class="grid"><article class="card reveal"><span class="ic"><svg aria-hidden="true"><use href="/assets/img/icons.svg#ban"/></svg></span><h3>No ads</h3><p>No advertising SDKs at all.</p></article><article class="card reveal"><span class="ic"><svg aria-hidden="true"><use href="/assets/img/icons.svg#lock"/></svg></span><h3>Keystore encryption</h3><p>Camera passwords are encrypted with Android Keystore.</p></article><article class="card reveal"><span class="ic"><svg aria-hidden="true"><use href="/assets/img/icons.svg#user"/></svg></span><h3>Account optional</h3><p>Guest mode works fully. Sign-in only syncs your camera list.</p></article><article class="card reveal"><span class="ic"><svg aria-hidden="true"><use href="/assets/img/icons.svg#refresh"/></svg></span><h3>In-app updates</h3><p>CamDeck checks this site for new releases and shows what changed.</p></article><article class="card reveal"><span class="ic"><svg aria-hidden="true"><use href="/assets/img/icons.svg#activity"/></svg></span><h3>Diagnostics</h3><p>Online/offline probes and an in-app log viewer with sensitive values redacted.</p></article></div>
+          </section>
+        </div>
+      </section>
+      <section class="section">
         <div class="wrap">
-          <div class="shots-rail">
-            <figure class="shot">
-              <div class="phone">
-                <img src="/assets/img/screens/cameras.png" width="800" height="1720" alt="Cameras dashboard" loading="lazy" />
-              </div>
-              <figcaption>Cameras</figcaption>
-            </figure>
-            <figure class="shot">
-              <div class="phone">
-                <img src="/assets/img/screens/camera-settings.png" width="800" height="1720" alt="Camera settings hub" loading="lazy" />
-              </div>
-              <figcaption>Camera hub</figcaption>
-            </figure>
-            <figure class="shot">
-              <div class="phone">
-                <img src="/assets/img/screens/recordings.png" width="800" height="1720" alt="Recordings library" loading="lazy" />
-              </div>
-              <figcaption>Recordings</figcaption>
-            </figure>
-            <figure class="shot">
-              <div class="phone">
-                <img src="/assets/img/screens/settings.png" width="800" height="1720" alt="Settings" loading="lazy" />
-              </div>
-              <figcaption>Settings</figcaption>
-            </figure>
+          <div class="cta-band reveal">
+            <h2>Ready when you are.</h2>
+            <p>Free download. No account needed to start.</p>
+            <a class="btn btn-primary btn-lg" data-download href="https://github.com/Naawaal/camdeck-site/releases/latest"><svg aria-hidden="true"><use href="/assets/img/icons.svg#android"/></svg>Download for Android</a>
           </div>
         </div>
       </section>
-
-      <section class="section">
-        <div class="wrap grid">
-          <article class="card">
-            <p class="overline">Cameras</p>
-            <h2>Multi-brand ready</h2>
-            <p>Add V380, O-KAM / VStarcam, ONVIF, and RTSP cameras. Quick Add, QR import, and LAN scan get devices online fast.</p>
-          </article>
-          <article class="card">
-            <p class="overline">Storage</p>
-            <h2>24/7 SD timelines</h2>
-            <p>Browse continuous microSD recordings on a day timeline, pull clips to the phone, and play them back without a vendor cloud.</p>
-          </article>
-          <article class="card">
-            <p class="overline">Backup</p>
-            <h2>Google Drive sync</h2>
-            <p>Optional Drive backup with Wi-Fi-only mode and background sync. CamDeck only sees folders it creates.</p>
-          </article>
-          <article class="card">
-            <p class="overline">Payments</p>
-            <h2>Payment soundbox</h2>
-            <p>Announce money received on the camera speaker for Nepal wallets and banks. Credits only — no OTPs or promo spam.</p>
-          </article>
-          <article class="card">
-            <p class="overline">Privacy</p>
-            <h2>Ad-free by design</h2>
-            <p>No advertising SDKs. Camera passwords stay in Android Keystore. Crashlytics never receives payment text.</p>
-          </article>
-          <article class="card">
-            <p class="overline">Updates</p>
-            <h2>In-app upgrades</h2>
-            <p>CamDeck checks the public release channel and offers an update with notes when a newer build is available.</p>
-          </article>
-        </div>
-        <div class="wrap cta-row" style="margin-top: 32px">
-          <a class="btn btn-primary" data-download href="https://github.com/Naawaal/camdeck-site/releases/latest">
-            Download for Android
-          </a>
-          <a class="btn btn-secondary" href="/changelog.html">Read changelog</a>
-        </div>
-      </section>
     </main>
-
     <footer class="site-footer">
       <div class="wrap">
-        <span>© <span id="y"></span> CamDeck</span>
-        <span><a href="/">Home</a> · <a href="/privacy.html">Privacy</a></span>
+        <div class="foot-grid">
+          <div>
+            <a class="brand" href="/"><img src="/assets/img/favicon.svg" alt="" width="30" height="30" />CamDeck</a>
+            <p>The ad-free Android app for V380, O-KAM, ONVIF and RTSP cameras.</p>
+          </div>
+          <div>
+            <h4>Product</h4>
+            <ul>
+              <li><a href="/features.html">Features</a></li>
+              <li><a href="/changelog.html">Changelog</a></li>
+              <li><a data-download href="https://github.com/Naawaal/camdeck-site/releases/latest">Download APK</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4>Project</h4>
+            <ul>
+              <li><a href="https://github.com/Naawaal/camdeck-site">GitHub</a></li>
+              <li><a href="https://github.com/Naawaal/camdeck-site/releases">Releases</a></li>
+              <li><a href="https://github.com/Naawaal/camdeck-site/issues">Report an issue</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4>Legal</h4>
+            <ul>
+              <li><a href="/privacy.html">Privacy policy</a></li>
+              <li><a href="mailto:nawalx197@gmail.com">Contact</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="foot-base">
+          <span>© <span data-year>2026</span> CamDeck</span>
+          <span>Latest release <span data-version>v1.0.1</span></span>
+        </div>
       </div>
     </footer>
-    <script>
-      document.getElementById("y").textContent = new Date().getFullYear();
-    </script>
-    <script src="/assets/js/site.js"></script>
+    <script src="/assets/js/site.js?v=2" defer></script>
   </body>
 </html>
