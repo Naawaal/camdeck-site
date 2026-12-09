@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Changelog — CamDeck</title>
+    <meta name="description" content="CamDeck release notes and Android build history." />
+    <link rel="icon" href="/assets/img/mark.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/assets/css/site.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="wrap nav">
+        <a class="brand" href="/">
+          <img class="brand-mark" src="/assets/img/mark.svg" alt="" />
+          CamDeck
+        </a>
+        <ul class="nav-links">
+          <li><a href="/features.html">Features</a></li>
+          <li><a href="/changelog.html" aria-current="page">Changelog</a></li>
+          <li><a href="/privacy.html" data-hide-sm>Privacy</a></li>
+        </ul>
+      </div>
+    </header>
+
+    <main class="wrap">
+      <div class="page-hero">
+        <h1>Changelog</h1>
+        <p>
+          Public release notes for CamDeck Android builds. Latest tag:
+          <strong data-latest-version>…</strong>
+        </p>
+      </div>
+      <div data-changelog class="prose">
+        <p>Loading releases…</p>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap">
+        <span>© <span id="y"></span> CamDeck</span>
+        <span>
+          <a href="https://github.com/Naawaal/camdeck/releases">GitHub Releases</a>
+        </span>
+      </div>
+    </footer>
+    <script>
+      document.getElementById("y").textContent = new Date().getFullYear();
+    </script>
+    <script src="/assets/js/site.js"></script>
+  </body>
+</html>

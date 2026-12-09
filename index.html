@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>CamDeck — Ad-free IP camera manager</title>
+    <meta
+      name="description"
+      content="CamDeck manages V380, O-KAM, ONVIF and RTSP cameras with 24/7 SD recording, Google Drive backup, and payment announcements — no ads."
+    />
+    <meta property="og:title" content="CamDeck" />
+    <meta
+      property="og:description"
+      content="Ad-free, local-first IP camera manager for Android."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="icon" href="/assets/img/mark.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/assets/css/site.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="wrap nav">
+        <a class="brand" href="/">
+          <img class="brand-mark" src="/assets/img/mark.svg" alt="" />
+          CamDeck
+        </a>
+        <ul class="nav-links">
+          <li><a href="/features.html">Features</a></li>
+          <li><a href="/changelog.html" data-hide-sm>Changelog</a></li>
+          <li><a href="/privacy.html" data-hide-sm>Privacy</a></li>
+        </ul>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="wrap hero-copy">
+          <div class="eyebrow">CamDeck for Android</div>
+          <h1>CamDeck</h1>
+          <p class="lede">
+            Ad-free camera control for your shop and home — SD timelines, Drive
+            backup, and payment alerts spoken on the camera.
+          </p>
+          <div class="cta-row">
+            <a
+              class="btn btn-primary"
+              data-download
+              href="https://github.com/Naawaal/camdeck/releases/latest"
+            >
+              Download for Android
+            </a>
+            <a class="btn btn-ghost" href="/features.html">See features</a>
+          </div>
+          <p class="meta-line" data-version-meta>Latest Android build · loading…</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap">
+        <span>© <span id="y"></span> CamDeck · com.nawaal.camdeck</span>
+        <span>
+          <a href="/privacy.html">Privacy</a>
+          ·
+          <a href="https://github.com/Naawaal/camdeck/releases">Releases</a>
+        </span>
+      </div>
+    </footer>
+    <script>
+      document.getElementById("y").textContent = new Date().getFullYear();
+    </script>
+    <script src="/assets/js/site.js"></script>
+  </body>
+</html>

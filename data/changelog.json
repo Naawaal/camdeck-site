@@ -1,0 +1,15 @@
+{
+  "releases": [
+    {
+      "version": "1.0.0",
+      "versionCode": 14,
+      "date": "2026-12-05",
+      "notes": [
+        "Payment announcements on camera talkback for Nepal wallets and banks",
+        "Nepali and English neural TTS with soundbox chime on camera or phone",
+        "24/7 SD recording timeline, Drive backup, and multi-brand camera support",
+        "Ad-free, local-first IP camera manager for Android"
+      ]
+    }
+  ]
+}
