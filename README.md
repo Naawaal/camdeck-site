@@ -31,7 +31,7 @@ After the first deploy, set the Flutter app’s manifest URL to:
   "version": "1.0.0",
   "versionCode": 14,
   "minSupportedVersionCode": 1,
-  "apkUrl": "https://github.com/Naawaal/camdeck/releases/download/v1.0.0/camdeck-1.0.0.apk",
+  "apkUrl": "https://github.com/Naawaal/camdeck-site/releases/download/v1.0.0/camdeck-1.0.0.apk",
   "pageUrl": "https://camdeck.pages.dev/",
   "changelog": ["…"],
   "forceUpdate": false,
