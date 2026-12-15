@@ -1,22 +1,23 @@
 {
-  "version": "1.0.0",
-  "versionCode": 16,
+  "version": "1.2.0",
+  "versionCode": 17,
   "minSupportedVersionCode": 1,
-  "apkUrl": "https://github.com/Naawaal/camdeck-site/releases/download/v1.0.0/camdeck-1.0.0.apk",
+  "apkUrl": "https://github.com/Naawaal/camdeck-site/releases/download/v1.2.0/camdeck-1.2.0.apk",
   "pageUrl": "https://camdeck.pages.dev/",
   "changelog": [
-    "Add V380, O-KAM Pro / VStarcam, ONVIF and RTSP cameras by device ID, IP address, RTSP link or the sticker QR code. CamDeck detects the brand for you.",
-    "Cameras already on your Wi-Fi show up ready to add: tap Add and enter the camera's password. CamDeck tells you if a camera is already in your list.",
-    "Import every camera from your V380 Pro or O-KAM Pro account at once.",
-    "24/7 recording on the camera's own microSD card, with recordings shown by day on a 24-hour timeline and a motion filter.",
-    "Back up a clip or a whole day to your own Google Drive, with Wi-Fi-only uploads and automatic background sync.",
-    "Payment soundbox: hear money received in 18 Nepali wallets and digital banks on the camera speaker or your phone, in Nepali or English.",
-    "Only money received is announced. OTPs, promotions and payments you send are never spoken.",
-    "Manage your cameras away from home without port forwarding.",
-    "Works without an account. Sign in only to sync your camera list to another phone.",
-    "CamDeck checks for new versions and offers updates right in the app.",
-    "No ads. Crash reports help us fix bugs and never include passwords, footage or payment details."
+    "Payment announcements now say the real amount you received. Before, the speaker could repeat the same amount (often 100 rupees) for every payment.",
+    "No payment is skipped when several arrive at once. Payments that come in while one is being announced are read out together next, for example \"4 payments received: 1500, 500, 300 and 50 rupees\".",
+    "Choose the payment speaker voice for each camera and language (Nepali or English), with a play button in the voice list to preview each voice before selecting it.",
+    "Fixed a crash when a V380 camera lost its connection through the cloud.",
+    "Fixed a crash when leaving the microSD screen while it was still loading.",
+    "Crash reports no longer include your cameras' network addresses, camera IDs, usernames or phone numbers.",
+    "Fixed V380 cameras with newer firmware failing to connect on Wi-Fi with \"Invalid username\". The app now tries the camera's own account name and device ID, and tells you clearly if the username or password is wrong.",
+    "V380 cameras: the camera connection no longer drops when the camera sends a short burst of unexpected data.",
+    "Newer O-KAM cameras keep working when O-KAM's servers are slow or down, and connect faster: CamDeck now uses the camera address it saved last time.",
+    "Payment announcements on the camera start sooner: the voice is now prepared while the app connects to the camera.",
+    "O-KAM cameras: leaving a camera's settings now tells the camera to stop sending video at once, instead of it streaming until the connection timed out.",
+    "EZVIZ cameras (still experimental): when connecting or the speaker fails, the app now says why, for example a wrong verification code, someone else using two-way talk, or the camera not reachable on your Wi-Fi. Device & Diagnostics shows the model, firmware and microSD size when the camera shares them."
   ],
   "forceUpdate": false,
-  "publishedAt": "2026-12-09T12:01:02.787Z"
+  "publishedAt": "2026-12-15T10:09:11.481Z"
 }
