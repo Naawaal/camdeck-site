@@ -22,7 +22,7 @@ Pushing the `vX.Y.Z` tag starts the app repository's release workflow.
 1. Builds the signed release APK.
 2. Creates (or updates) the GitHub Release `vX.Y.Z` on **this** repo with `camdeck-X.Y.Z.apk`.
 3. Runs `scripts/apply-release.mjs`, which rewrites:
-   - `version.json` and `data/latest.json` — newest version, APK URL, notes
+   - `version.json` and `data/latest.json` — newest version, HTTPS APK URL, SHA-256 of the signed APK (required via --sha256), notes
    - `data/changelog.json` — prepends the release to the history
 4. Commits `release: CamDeck X.Y.Z+N` as `camdeck-release-bot` and pushes `main`.
 5. Cloudflare Pages redeploys; download buttons and installed apps pick up the new build.

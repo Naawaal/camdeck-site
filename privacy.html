@@ -51,7 +51,7 @@
       <div class="wrap page-head">
         <span class="eyebrow">Privacy</span>
         <h1>Privacy policy</h1>
-        <p class="lede">Effective December 15, 2026 · CamDeck for Android (<code>com.nawaal.camdeck</code>)</p>
+        <p class="lede">Effective December 27, 2026 · CamDeck for Android (<code>com.nawaal.camdeck</code>)</p>
       </div>
       <div class="wrap doc">
         <nav class="toc" aria-label="On this page">
@@ -71,23 +71,28 @@
             <ul>
               <li>No advertisements and no advertising SDKs.</li>
               <li>CamDeck does not sell your data, camera footage or payment alerts.</li>
-              <li>Your cameras, recordings and passwords stay on your phone and camera unless you turn on a feature that says otherwise.</li>
+              <li>Your cameras, recordings and passwords stay on your phone and camera unless you turn on a feature that says otherwise. The one exception: camera passwords also get a backup in your Google account that only your screen lock can open.</li>
             </ul>
           </div>
           <h2 id="local">Local storage</h2>
           <p>Camera profiles, preferences, encrypted credentials (Android Keystore), recordings staged on the phone and diagnostic logs stay on the device unless you share them.</p>
+          <p>From version 1.3.0, a copy of your camera passwords is kept in Google Block Store, so reinstalling CamDeck or moving to a new phone on the same Google account brings them back. It is end-to-end encrypted with your screen lock, so neither Google nor CamDeck can read it; without a screen lock it is not sent to your account. Removing a camera or clearing local data deletes it. Uninstalling CamDeck does not: that is what lets a reinstall bring the passwords back.</p>
           <h2 id="account">Optional account</h2>
-          <p>Guest mode works without an account. Email or Google sign-in is only for your CamDeck session and syncing your camera list. Google Sign-In for login does not request Drive permissions.</p>
+          <p>Guest mode works without an account. Email or Google sign-in lets you sync your camera list and choose which phone uses a camera speaker. Google Sign-In for login does not request Drive permissions.</p>
+          <p>From version 1.3.0, when you turn on a camera speaker while signed in, Supabase stores the camera ID or host address and a random token under your account. CamDeck checks the token to see whether another phone has taken over. This check sends no payment details. To stop misuse, Supabase counts these checks each minute under a short code made from your network address; the address itself is not stored.</p>
           <h2 id="import">Importing from vendor apps</h2>
           <p>When you import cameras from V380 Pro or O-KAM Pro, your vendor password is sent only to that vendor’s own server. It is never uploaded to CamDeck. If you choose to stay connected for remote viewing, it is kept encrypted on this phone.</p>
           <h2 id="drive">Google Drive backup</h2>
           <p>Backup is optional and off by default. CamDeck requests <code>drive.file</code> only when you turn backup on, and can access only files it creates under <code>CamDeck/</code>. Turn it off in Settings, or revoke access in <a href="https://myaccount.google.com/permissions">Google Account permissions</a>.</p>
           <p>Use of Google APIs follows the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
           <h2 id="payments">Payment announcements</h2>
-          <p>Notification and SMS parsing runs on the phone. Message bodies are not uploaded. Only money received is announced, and only when you enable it for a camera.</p>
+          <p>Notification and SMS parsing runs on the phone. Message bodies are never uploaded or logged. Only money received is announced, and only when you turn announcements on for this phone or a camera.</p>
+          <p>From version 1.3.0, this applies to selected apps and optional SMS from sender IDs and short codes. CamDeck temporarily saves alert text in private storage on this phone, including any OTPs or balances in the alert. It deletes the text after checking or speaking the alert. Unprocessed alerts expire after 6 hours. Android can delay deletion until the next cleanup or app start. When CamDeck starts again it also checks the status bar for payment alerts that arrived while it was closed, never from before you turned announcements on.</p>
+          <p>Payment history shows the amount, time, source and playback result for 90 days. Older records are removed during use. History excludes message text and stays on this phone. It never includes the message text, payer name or account details, and it is never uploaded. If announcements are on, CamDeck turns them back on after the phone restarts or the app is updated.</p>
           <h2 id="telemetry">Crash reports and analytics</h2>
           <p>Release builds use Firebase Crashlytics and Analytics to find crashes and understand which features are used. They never receive camera passwords, Drive contents, notification bodies or payment sender details.</p>
           <p>If you tap <strong>Send report to developer</strong> in Settings &rarr; Logs, CamDeck sends the newest part of its log (about 56 KB at most) to Crashlytics with a short report ID you can share with us. Passwords, email addresses, network addresses, camera IDs, usernames and phone numbers are removed first. Video, audio and payment messages are never included. Nothing is sent unless you tap the button.</p>
+          <p>From version 1.3.0, release builds also check Shorebird's servers for small fixes to the installed version and download them in the background. The check sends only the app ID, the installed version and fix number, the platform and CPU type, and a random install ID used to count installs; never your cameras, payments, logs or account details. A downloaded fix is used after the app restarts (<a href="https://shorebird.dev/privacy">Shorebird privacy policy</a>).</p>
           <h2 id="contact">Contact</h2>
           <p>Questions or requests: <a href="mailto:nawalx197@gmail.com">nawalx197@gmail.com</a>.</p>
         </article>

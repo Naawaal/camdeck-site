@@ -7,6 +7,7 @@
  *     --version 1.0.0 \
  *     --version-code 15 \
  *     --apk-url https://github.com/Naawaal/camdeck-site/releases/download/v1.0.0/camdeck-1.0.0.apk \
+ *     --sha256 "<64 hex characters>" \
  *     --notes-file /tmp/notes.txt \
  *     [--force] \
  *     [--min-supported 1] \
@@ -32,6 +33,12 @@ function flag(name) {
 const version = arg("version");
 const versionCode = Number(arg("version-code"));
 const apkUrl = arg("apk-url");
+const sha256 = arg("sha256");
+if (!/^https:\/\//i.test(apkUrl ?? "") || !/^[a-f0-9]{64}$/i.test(sha256 ?? "")) {
+  throw new Error("An HTTPS --apk-url and --sha256 digest are required");
+}
+const url = new URL(apkUrl);
+if (!url.hostname || url.username || url.password) throw new Error("Invalid APK URL");
 const notesFile = arg("notes-file");
 const pageUrl = arg("page-url", "https://camdeck.pages.dev/");
 const minSupportedVersionCode = Number(arg("min-supported", "1"));
@@ -56,6 +63,7 @@ const latest = {
   versionCode,
   minSupportedVersionCode,
   apkUrl,
+  sha256,
   pageUrl,
   changelog: changelogLines.slice(0, 12),
   forceUpdate,
