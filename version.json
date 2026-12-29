@@ -1,23 +1,24 @@
 {
-  "version": "1.2.0",
-  "versionCode": 17,
+  "version": "1.3.0",
+  "versionCode": 18,
   "minSupportedVersionCode": 1,
-  "apkUrl": "https://github.com/Naawaal/camdeck-site/releases/download/v1.2.0/camdeck-1.2.0.apk",
+  "apkUrl": "https://github.com/Naawaal/camdeck-site/releases/download/v1.3.0/camdeck-1.3.0.apk",
+  "sha256": "d5baeb550a64d1f513cc5082587c5b3d2238340d83ca9733a0b3c6d7239395c9",
   "pageUrl": "https://camdeck.pages.dev/",
   "changelog": [
-    "Payment announcements now say the real amount you received. Before, the speaker could repeat the same amount (often 100 rupees) for every payment.",
-    "No payment is skipped when several arrive at once. Payments that come in while one is being announced are read out together next, for example \"4 payments received: 1500, 500, 300 and 50 rupees\".",
-    "Choose the payment speaker voice for each camera and language (Nepali or English), with a play button in the voice list to preview each voice before selecting it.",
-    "Fixed a crash when a V380 camera lost its connection through the cloud.",
-    "Fixed a crash when leaving the microSD screen while it was still loading.",
-    "Crash reports no longer include your cameras' network addresses, camera IDs, usernames or phone numbers.",
-    "Fixed V380 cameras with newer firmware failing to connect on Wi-Fi with \"Invalid username\". The app now tries the camera's own account name and device ID, and tells you clearly if the username or password is wrong.",
-    "V380 cameras: the camera connection no longer drops when the camera sends a short burst of unexpected data.",
-    "Newer O-KAM cameras keep working when O-KAM's servers are slow or down, and connect faster: CamDeck now uses the camera address it saved last time.",
-    "Payment announcements on the camera start sooner: the voice is now prepared while the app connects to the camera.",
-    "O-KAM cameras: leaving a camera's settings now tells the camera to stop sending video at once, instead of it streaming until the connection timed out.",
-    "EZVIZ cameras (still experimental): when connecting or the speaker fails, the app now says why, for example a wrong verification code, someone else using two-way talk, or the camera not reachable on your Wi-Fi. Device & Diagnostics shows the model, firmware and microSD size when the camera shares them."
+    "A camera that is slow to connect no longer stays connected in the background after the app gave up on it. This could keep the camera busy, so the next payment announcement or settings screen failed to reach it.",
+    "Newer O-KAM cameras: when the camera's speaker can't be reached, the payment is now spoken on the phone straight away, instead of first trying a speaker connection the camera always refuses.",
+    "V380 cameras on your Wi-Fi connect faster after the first time: CamDeck remembers which sign-in the camera accepted, so payment announcements start sooner.",
+    "Searching your Wi-Fi for O-KAM cameras no longer reports an error when the phone blocks the search, for example while a VPN or data saver is on.",
+    "Payment voice, language, SMS and the list of wallets and banks are now set once for all your cameras. Your current choices are kept. If cameras had different choices, all wallets and banks that were on for any camera stay on. Each camera still has its own on/off switch and speaker choice.",
+    "No camera? You can now hear payments on this phone alone. Open the new Payments tab and tap \"Use this phone\".",
+    "New Payments tab: see your last payment, today's total and recent payments. Payments that could not be spoken are marked \"Not spoken\".",
+    "Payment history for the last 90 days, with totals by wallet or bank and a search by amount. It is kept only on this phone, and history excludes message text. Older payments are deleted automatically. Use the eye button to hide amounts on screen.",
+    "The Payments tab opens first when payment announcements are on.",
+    "If Android closed CamDeck when a payment came in, the payment is no longer lost. When CamDeck starts again it finds it: a payment from the last 2 minutes is spoken, and an older one shows on the Payments tab as \"Not spoken\".",
+    "Payment announcements start again by themselves after the phone restarts or CamDeck is updated.",
+    "New \"Keep CamDeck running\" card on the Payments tab. It helps you allow unrestricted battery use and, on Samsung, Xiaomi, Oppo, Realme, OnePlus, Vivo, Huawei and Honor phones, find the setting that stops the phone from closing CamDeck."
   ],
   "forceUpdate": false,
-  "publishedAt": "2026-12-15T10:09:11.481Z"
+  "publishedAt": "2026-12-29T04:15:57.275Z"
 }

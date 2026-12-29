@@ -1,6 +1,33 @@
 {
   "releases": [
     {
+      "version": "1.3.0",
+      "versionCode": 18,
+      "date": "2026-12-29",
+      "notes": [
+        "A camera that is slow to connect no longer stays connected in the background after the app gave up on it. This could keep the camera busy, so the next payment announcement or settings screen failed to reach it.",
+        "Newer O-KAM cameras: when the camera's speaker can't be reached, the payment is now spoken on the phone straight away, instead of first trying a speaker connection the camera always refuses.",
+        "V380 cameras on your Wi-Fi connect faster after the first time: CamDeck remembers which sign-in the camera accepted, so payment announcements start sooner.",
+        "Searching your Wi-Fi for O-KAM cameras no longer reports an error when the phone blocks the search, for example while a VPN or data saver is on.",
+        "Payment voice, language, SMS and the list of wallets and banks are now set once for all your cameras. Your current choices are kept. If cameras had different choices, all wallets and banks that were on for any camera stay on. Each camera still has its own on/off switch and speaker choice.",
+        "No camera? You can now hear payments on this phone alone. Open the new Payments tab and tap \"Use this phone\".",
+        "New Payments tab: see your last payment, today's total and recent payments. Payments that could not be spoken are marked \"Not spoken\".",
+        "Payment history for the last 90 days, with totals by wallet or bank and a search by amount. It is kept only on this phone, and history excludes message text. Older payments are deleted automatically. Use the eye button to hide amounts on screen.",
+        "The Payments tab opens first when payment announcements are on.",
+        "If Android closed CamDeck when a payment came in, the payment is no longer lost. When CamDeck starts again it finds it: a payment from the last 2 minutes is spoken, and an older one shows on the Payments tab as \"Not spoken\".",
+        "Payment announcements start again by themselves after the phone restarts or CamDeck is updated.",
+        "New \"Keep CamDeck running\" card on the Payments tab. It helps you allow unrestricted battery use and, on Samsung, Xiaomi, Oppo, Realme, OnePlus, Vivo, Huawei and Honor phones, find the setting that stops the phone from closing CamDeck.",
+        "Cameras list: a summary at the top shows how many cameras are recording and if one needs attention. Offline cameras are listed first, with a hint and a \"Try again\" button.",
+        "Camera screen: payment voice, language and wallets moved to Payment settings, so the camera screen only shows its on/off switch, speaker choice and test. \"Remove this camera\" is now at the bottom, away from other buttons.",
+        "Choosing speakers is now one step: a list of your speakers, each with its own switch and what it still needs.",
+        "Cameras that came from your account on another phone ask for their password before they can speak payments, instead of quietly not working.",
+        "Using CamDeck on two phones with the same account: a camera speaker is used by one phone at a time, the one where you switched it on last. The other phone stops speaking on that camera and says so, so a payment is not heard twice.",
+        "Small fixes can now reach you without downloading a new version. When one is ready, CamDeck asks you to restart it.",
+        "Reinstalling CamDeck or moving to a new phone no longer means typing every camera password again: if your phone has a screen lock, they come back from an encrypted backup in your Google account.",
+        "\"Use a camera speaker\" now lists only your cameras."
+      ]
+    },
+    {
       "version": "1.2.0",
       "versionCode": 17,
       "date": "2026-12-15",
